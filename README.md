@@ -1,5 +1,7 @@
 # sessioncli
 
+Other languages: [فارسی](README.fa.md) · [Русский](README.ru.md) · [Español](README.es.md) · [中文](README.zh.md)
+
 A Go command-line client for [Session](https://getsession.org), implementing the
 protocol used by `session-foundation/session-desktop`: 13-word recovery phrase →
 Ed25519/X25519 keys → swarm storage with onion routing, plus text and file
