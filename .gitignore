@@ -1,0 +1,4 @@
+# built binaries
+sessioncli
+sessionctl
+*.exe
