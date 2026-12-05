@@ -2,3 +2,9 @@
 sessioncli
 sessionctl
 *.exe
+
+# release artifacts
+dist/
+*.tar.gz
+*.zip
+*.tgz
